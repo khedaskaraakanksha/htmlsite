@@ -1,0 +1,212 @@
+/* BODY */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+}
+
+/* NAVBAR */
+/* NAVBAR FINAL FIX */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(255,255,255,0.6);
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+
+    box-sizing: border-box;   /* IMPORTANT */
+}
+
+/* LOGO */
+header h2 {
+    margin: 0;
+    font-size: 20px;
+    white-space: nowrap;   /* line break nako */
+}
+
+/* NAV LINKS */
+nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: nowrap;   /* break nako */
+}
+
+/* LINKS STYLE */
+nav a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 14px;
+    white-space: nowrap;   /* text break nako */
+}
+
+/* SCROLL FIX */
+html {
+    scroll-behavior: smooth;
+}
+
+section {
+    padding: 100px 20px;
+    scroll-margin-top: 90px;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    text-align: center;
+    padding-top: 120px;
+    position: relative;   /* IMPORTANT */
+}
+
+.hero button {
+    padding: 10px 20px;
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+
+    /* CENTER ON IMAGE */
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.hero-img {
+    width: 250px;
+    margin-top: 20px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+/* ABOUT */
+.about-section {
+    text-align: center;
+    max-width: 800px;
+    margin: auto;
+}
+
+.about-section p {
+    text-align: justify;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.about-video {
+    width: 280px;
+    margin: 20px;
+}
+
+.about-img {
+    width: 280px;
+    margin: 20px;
+}
+
+/* TOOLS */
+.tools-section {
+    text-align: center;
+}
+
+.tools-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.tool-img {
+    width: 150px;
+}
+
+.tools-text {
+    max-width: 500px;
+    text-align: justify;
+    line-height: 1.6;
+}
+
+/* SERVICES */
+.services-section {
+    text-align: center;
+}
+
+.services-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.service-card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    width: 200px;
+}
+
+.services-top-img,
+.services-bottom-img {
+    margin: 20px;
+}
+
+.services-top-img img,
+.services-bottom-img img {
+    width: 300px;
+}
+
+/* CONTACT */
+.contact-section {
+    text-align: center;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.contact-info {
+    text-align: left;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+}
+
+.contact-form button {
+    padding: 10px;
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 30px;
+    background: rgba(255,255,255,0.4);
+    margin-top: 50px;
+}
+
+footer a {
+    text-decoration: none;
+    color: black;
+    margin: 0 5px;
+}
